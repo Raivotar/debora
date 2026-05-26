@@ -539,7 +539,11 @@ button {
     margin-top: 0.5rem;
   }
   
-  .about-grid, .services-grid, .footer-grid {
+  .container {
+    padding: 0 1.25rem;
+  }
+  
+  .curation-grid, .about-grid, .services-grid, .footer-grid {
     grid-template-columns: 1fr;
   }
 
