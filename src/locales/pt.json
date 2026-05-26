@@ -1,0 +1,65 @@
+{
+  "header": {
+    "buy": "Comprar",
+    "rent": "Alugar",
+    "about": "Sobre a Broker",
+    "advertise": "Anunciar",
+    "contact": "Contato",
+    "whatsapp": "Fale com um Corretor"
+  },
+  "hero": {
+    "title": "Encontre o imóvel que eleva a sua vida a outro patamar.",
+    "subtitle": "Curadoria exclusiva em Mogi Guaçu e região.",
+    "search": {
+      "buy": "Comprar",
+      "rent": "Alugar",
+      "type": "Tipo de Imóvel",
+      "city": "Cidade",
+      "button": "Buscar"
+    }
+  },
+  "curation": {
+    "title": "A Curadoria",
+    "subtitle": "Imóveis exclusivos selecionados a dedo.",
+    "bedrooms": "quartos",
+    "parking": "vagas",
+    "area": "m²",
+    "whatsapp_btn": "Fale no WhatsApp",
+    "details_btn": "Ver Detalhes"
+  },
+  "about": {
+    "title": "Débora Brokêr",
+    "subtitle": "Corretora de Imóveis Especialista & CEO da Elleve",
+    "p1": "Iniciei minha jornada na Construtora Cyrela em Campinas/SP, líder no Alto Padrão com mais de 60 anos de mercado. Essa base sólida moldou minha visão: meu trabalho vai muito além de vender imóveis, eu conduzo conquistas com excelência.",
+    "p2": "Acredito que cada imóvel carrega uma história, um novo começo e uma decisão importante de vida. Por isso, ofereço uma assessoria imobiliária estratégica e personalizada, acompanhando o cliente com segurança, clareza e atenção aos detalhes — da escolha do imóvel à assinatura final.",
+    "p3": "Com forte atuação em Mogi Guaçu/SP e região, conecto pessoas a oportunidades que fazem sentido para o seu momento de vida, para a construção do seu patrimônio e para o seu futuro.",
+    "instagram": "Siga @deborabroker_",
+    "consulting": "Agende uma consultoria"
+  },
+  "services": {
+    "title": "Especialidades e Foco de Atuação",
+    "card1": {
+      "title": "Assessoria Completa",
+      "desc": "Gestão 360º para compra, venda e investimentos. Atuação em imóveis novos, usados, lançamentos, terrenos, financiamentos e regularização de documentação."
+    },
+    "card2": {
+      "title": "Primeiro Imóvel",
+      "desc": "Transformando o sonho da casa própria em uma conquista possível. Estratégia personalizada, guiando você desde a simulação de financiamento até a entrega das chaves."
+    },
+    "card3": {
+      "title": "Investimento e Patrimônio",
+      "desc": "Conectando você às oportunidades ideais para o seu momento. Curadoria precisa buscando a melhor rentabilidade e valorização de acordo com o seu perfil."
+    }
+  },
+  "capture": {
+    "title": "Venda seu imóvel com segurança e rapidez.",
+    "subtitle": "Deixe a Elleve cuidar de todo o processo de venda ou locação do seu patrimônio.",
+    "button": "Cadastre seu Imóvel"
+  },
+  "footer": {
+    "rights": "© 2026 Elleve Imobiliária. Todos os direitos reservados.",
+    "creci": "CRECI J-XXXX",
+    "links": "Links Úteis",
+    "contact": "Contato"
+  }
+}
