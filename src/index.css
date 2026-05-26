@@ -161,6 +161,38 @@ button {
   color: var(--color-secondary);
 }
 
+.mobile-menu-btn {
+  display: none;
+  color: var(--color-primary);
+  padding: 0.5rem;
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-white);
+  padding: 1rem 2rem 2rem;
+  box-shadow: var(--shadow-md);
+  border-top: 1px solid rgba(0,0,0,0.05);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+}
+
+.mobile-nav-link {
+  padding: 1rem 0;
+  font-weight: 500;
+  color: var(--color-primary);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  display: block;
+}
+
+.mobile-nav-btn {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
 /* Hero */
 .hero {
   position: relative;
@@ -466,12 +498,29 @@ button {
 
 /* Responsive */
 @media (max-width: 768px) {
+  .header-content {
+    height: 80px;
+  }
+  
+  .logo-img {
+    height: 60px;
+    max-width: 200px;
+  }
+
   .nav-links {
     display: none;
   }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .hero {
+    padding-top: 80px;
+  }
   
   .hero-title {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
   
   .search-bar {
@@ -484,8 +533,17 @@ button {
     border-bottom: 1px solid #E2E8F0;
     width: 100%;
   }
+
+  .search-bar .btn-primary {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
   
   .about-grid, .services-grid, .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 3rem 0;
   }
 }

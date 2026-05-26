@@ -1,7 +1,9 @@
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Bed, Car, Square, Search, MessageCircle, ArrowRight, Building, Key, TrendingUp } from 'lucide-react';
+import { Bed, Car, Square, Search, MessageCircle, ArrowRight, Building, Key, TrendingUp, Menu, X } from 'lucide-react';
 
 function App() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { t } = useTranslation();
 
   const properties = [
@@ -50,7 +52,24 @@ function App() {
               {t('header.whatsapp')}
             </button>
           </nav>
+
+          <button className="mobile-menu-btn" onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+            {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
         </div>
+
+        {isMobileMenuOpen && (
+          <div className="mobile-nav">
+            <a href="#comprar" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>{t('header.buy')}</a>
+            <a href="#alugar" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>{t('header.rent')}</a>
+            <a href="#sobre" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>{t('header.about')}</a>
+            <a href="#anunciar" className="mobile-nav-link" onClick={() => setIsMobileMenuOpen(false)}>{t('header.advertise')}</a>
+            <button className="btn-primary mobile-nav-btn">
+              <MessageCircle size={20} />
+              {t('header.whatsapp')}
+            </button>
+          </div>
+        )}
       </header>
 
       <main>
